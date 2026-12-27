@@ -374,4 +374,16 @@ RASPONSIVENESS
   textarea {
     width: 100%;
   }
+  a {
+    font-size: 14px;
+  }
+  .footer__link {
+    padding: 0 10px;
+  }
+  li {
+    padding-left: 10px;
+  }
+  .logo__text {
+    font-size: 14px;
+  }
 }
