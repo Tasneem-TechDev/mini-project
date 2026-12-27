@@ -359,3 +359,19 @@ RASPONSIVENESS
     width: 100%;
   }
 }
+
+@media (max-width: 480px) {
+  .course {
+    margin-left: 16px;
+  }
+  .course__icon {
+    font-size: 50px;
+  }
+  .course__title {
+    font-size: 28px;
+  }
+  input,
+  textarea {
+    width: 100%;
+  }
+}
